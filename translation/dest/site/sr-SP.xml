@@ -182,6 +182,7 @@
   <string name="flipBoard">Окрени таблу</string>
   <string name="threefoldRepetition">Троструко поновљена позиција</string>
   <string name="claimADraw">Прогласи реми</string>
+  <string name="drawClaimed">Реми је затражен</string>
   <string name="offerDraw">Понуди реми</string>
   <string name="draw">Реми</string>
   <plurals name="nbPlayers">
